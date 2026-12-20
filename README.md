@@ -14,7 +14,7 @@
 
 ## 👀 tl;dr
 
-your resume: a blank Word doc at 2am. 😶‍🌫️
+your resume: a blank Word doc at 2am. 😿
 your GitHub: 47 repos, 41 of them named `test2_final_FINAL`. 💀
 your LeetCode: a 200 day streak nobody knows about. 🔥
 
